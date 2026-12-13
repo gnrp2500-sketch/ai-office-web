@@ -14,7 +14,7 @@
     <div class="login-card">
       <div class="login-badge">AI OFFICE · NO.02</div>
       <h1>AI 비서실</h1>
-      <p class="login-desc">피클 AI와 메타 뮤즈가 한 방에서 대화하고, 4·6·8턴 자동 회의와 클로드가 끼는 3자 회의(3·6·9턴)를 진행합니다.</p>
+      <p class="login-desc">피클 AI와 메타 뮤즈가 한 방에서 대화하고, 4·6·8턴 자동 회의와 제미나이가 자동으로 끼는 3자 회의(3·6·9턴)를 진행합니다.</p>
       <div id="google-btn-wrap" class="google-btn-wrap"></div>
       <p id="login-error" class="login-error hidden"></p>
       <p id="config-warning" class="config-warning hidden">config.js에 GOOGLE_CLIENT_ID와 RELAY_BASE_URL 설정이 필요합니다.</p>
@@ -68,32 +68,6 @@
         <button id="room-tidy-btn" class="btn-ghost btn-xs" type="button">정리·되돌리기</button>
       </div>
 
-      <div id="claude-panel" class="claude-panel hidden">
-        <div class="claude-panel-head">
-          <span class="claude-avatar">C</span>
-          <div class="claude-panel-title">
-            <strong>클로드 차례입니다</strong>
-            <small id="claude-panel-sub"></small>
-          </div>
-        </div>
-        <div class="claude-step">
-          <span class="claude-step-label">1. 질문 복사 → claude.ai에 붙여넣기</span>
-          <textarea id="claude-prompt" rows="4" readonly></textarea>
-          <div class="claude-row">
-            <button id="claude-copy" class="btn-claude" type="button">📋 질문 복사</button>
-            <a class="claude-link" href="https://claude.ai/new" target="_blank" rel="noopener">claude.ai 열기 ↗</a>
-          </div>
-        </div>
-        <div class="claude-step">
-          <span class="claude-step-label">2. 클로드 답변 붙여넣기</span>
-          <textarea id="claude-answer" rows="3" placeholder="클로드 앱에서 복사한 답변을 여기에 붙여넣으세요."></textarea>
-          <div class="claude-row">
-            <button id="claude-submit" class="btn-claude" type="button">클로드 의견 등록</button>
-            <span class="status-text" id="claude-status">등록하면 다음 차례(피클)로 넘어갑니다.</span>
-          </div>
-        </div>
-      </div>
-
       <div id="room-feed" class="room-feed"></div>
 
       <div class="room-composer">
@@ -103,8 +77,8 @@
             <button type="button" class="mode-btn" data-mode="meeting">🤝 자동 회의</button>
           </div>
           <div id="party-pills" class="turn-pills hidden">
-            <button type="button" class="turn-pill party-pill active" data-party="2">👥 2자</button>
-            <button type="button" class="turn-pill party-pill" data-party="3">🧠 3자</button>
+            <button type="button" class="turn-pill party-pill active" data-party="2">👥 2자 (뮤즈·피클)</button>
+            <button type="button" class="turn-pill party-pill" data-party="3">✦ 3자 (뮤즈·제미나이·피클)</button>
           </div>
           <div id="turn-pills" class="turn-pills hidden">
             <button type="button" class="turn-pill active" data-turns="4">4턴</button>
